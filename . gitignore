@@ -1,0 +1,17 @@
+# Ignore all environment files
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+
+# But allow the example file to be committed
+!.env.example
+
+# Ignore node_modules
+node_modules/
+
+# Ignore logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
